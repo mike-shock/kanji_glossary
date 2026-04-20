@@ -1,0 +1,19 @@
+SPA = single-page app web client:
+ technologies:
+ + WASM + JS
+ - only WASM
+ - GopherJS?
+
+ structure:
+ + place JS in a separate file in /ststic/
+
+ features:
+ + ascending and descending sorting in the list
+ + page navigation (first, previous, next, last)
+ ! make correct navigation with true page numbers
+ + search in SPA web client
+ + status line with search results
+ + navigation on find results page
+ - navigation by one record on "kanji page"
+ - return from "kanji page" to the "list page" with correct  number, not the 1st
+ - DOM manipulations in WASM

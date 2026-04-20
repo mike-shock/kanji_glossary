@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <script src="wasm_exec.js"></script>
+  <title>Kanji List: SPA/WASM</title>
+  <link rel="stylesheet" type="text/css" href="/static/list.css">
+  <script type="text/javascript" src="/static/utility.js"></script>
+  <script>
+    let result = {};
+    let kanji_list = [];
+    let kanji_one = {};
+    let order = "ASC";
+    let sort = "";
+    let page_size = 20;
+    let last_page = 0;
+    let current_page = -1;
+    let previous_page = -1;
+
+    let wasmLoaded = false;
+    const go = new Go();
+       WebAssembly.instantiateStreaming(fetch("mpa.wasm"), go.importObject).then((result) => {
+         go.run(result.instance);
+         wasmLoaded = true;
+         REST("http://localhost:2525/api/v1/list");
+    });
+
+    async function REST(url) {
+      try {
+        const response = await GoWebRequestFunc(url);
+        const message = await response.json();
+        console.log(message);
+        result = message;
+        console.log("Result received.");
+        console.log(Array.isArray(result));
+        if (Array.isArray(result)) {
+          kanji_list = result;
+          updateList(-1);
+        } else {
+          kanji_one = result;
+          updateOne();
+        }
+      } catch (err) {
+        console.error('Caught exception', err)
+      }
+    };
+
+    function send(url) {
+      REST(url);
+    }
+  </script>
+  <script type="text/javascript" src="/static/spa.js"></script>
+ </head>
+ <body>
+  <table width="100%">
+    <tr>
+      <td><h1><a href="/spa">Kanji Glossary</a> / 字典</h1></td>
+      <td style="text-align: right;"><a href="/kanji">MPA</a></td>
+    </tr>
+  </table>
+  <hr />
+
+  <div id="messages">
+  </div>
+  <hr />
+  <div id="search">
+    <button onclick="includeInner('search', finder);">Find</button>
+  </div>
+  <hr />
+
+ <div id="one">
+  <table class="outer">
+    <tr><td><span id="number"> ? </span></td><td>号 No</td></tr>
+    <tr>
+      <td><span class="kanji" id="ji"> ? </span></td>
+      <td>
+        <table class="inner">
+          <tr><td>音 On</td></td><td><span id="on"> ? </span></td></tr>
+          <tr><td>訓 Kun</td><td><span id="kun"> ? </span></td></tr>
+          <tr><td>訳 Translation</td><td><span id="translation"> ? </span></td></tr>
+          <tr><td>例 Examples</td><td><span id="examples"> ? </span></td></tr>
+          <tr><td>部 Tags</td><td><span id="tags"> ? </span></td></tr>
+          <tr><td>冊 Book</td><td><span id="book"> ? </span></tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td><span id ="radical_no"> ? </span></td>
+      <td><span>意符 Radical No</span></td>
+    </tr>
+    <tr>
+      <td><span id="strokes"> ? </span></td>
+      <td><span>字画 Strokes</span></td>
+    </tr>
+  </table>
+  <button id="back" onclick="backToList();"><span style="font-size:x-large">←</span></button>
+  </div>
+
+  <div id="list">
+  </div>
+  <hr />
+   <div id="navigation">
+    <button id="first" onclick="pager('first');"><span style="font-size:x-large">●</span></button>
+    <button id="previous" onclick="pager('previous');"><span style="font-size:x-large">◄</span></button>
+    <span id="pages"> ... <span id="current_page"></span> ... </span>
+    <button id="next" onclick="pager('next');"><span style="font-size:x-large">►</span></button>
+    <button id="last" onclick="pager('last');"><span style="font-size:x-large">■</span></button>
+   </div>
+  <hr />
+</body>
+</html>

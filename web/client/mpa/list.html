@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <title>Kanji List: MPA</title>
+  <link rel="stylesheet" type="text/css" href="/static/list.css">
+  <script>
+    var last_page = {{.Pages}};
+    var current_page = 0;
+  </script>
+  <script type="text/javascript" src="/static/utility.js"></script>
+  <script type="text/javascript" src="/static/mpa.js"></script>
+</head>
+<body onload="pages();">
+  <table width="100%">
+    <tr>
+      <td><h1><a href="/kanji">Kanji Glossary</a> / 字典</h1></td>
+      <td style="text-align: right;"><a href="/spa">SPA</a></td>
+    </tr>
+  </table>
+  <div id="search">
+    <button onclick="includeInner('search', finder);">Find</button>
+  </div>
+   <hr />
+  <table>
+    <tbody>
+     <tr>
+      <td><a id="number" href="" onclick="setOrder('number');">号 No</a></td>
+      <td>漢字 <span class="bold">Kanji</span></td>
+      <td><a id="radical_no" href="" onclick="setOrder('radical_no');">意符 <span class="bold">Radical No</span></a></td>
+      <td>音 <span class="bold">On</span></td>
+      <td>訓 <span class="bold">Kun</span></td>
+      <td>訳 <span class="bold">Translation</span></td>
+      <td>冊 <span class="bold">Book</span></td>
+      <td><a id="strokes" href="" onclick="setOrder('strokes');">字画 <span class="bold">Strokes</span></a></td>
+     </tr>
+  {{range .List}}
+    <tr>   
+      <td><span>{{.Number}}</span></td>
+      <td><a href="/kanji/{{.Number}}"><span class="big">{{.Ji}}</span></a></td>
+      <td><span>{{.RadicalNo}}</span></td>
+      <td><span>{{.On}}</span></td>
+      <td><span>{{.Kun}}</span></td>
+      <td><span>{{.Translation}}</span></td>
+      <td><span>{{.Book}}</span></td>
+      <td><span>{{.Strokes}}</span></td>
+    </tr>
+  {{end}}
+  </tbody>
+  </table>
+  <hr />
+   <div id="navigation">
+    <a href="/kanji?page=1" id="first" ><span style="font-size:x-large">●</span></a>
+    <a href="#" id="previous" onclick="pager('previous');"><span style="font-size:x-large">◄</span></a>
+    <span id="pages"> ... <span id="current_page"><script>document.write(current_page);</script></span> ... </span>
+    <a href="#" id="next" onclick="pager('next');"><span style="font-size:x-large">►</span></a>
+    <a href="#" id="last" onclick="pager('last');"><span style="font-size:x-large">■</span></a>
+   </div>
+  <hr />  
+</body>
+</html>

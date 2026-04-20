@@ -1,0 +1,25 @@
+    body {
+      font-family: sans-serif;
+    }
+    .kanji {
+      font-size: 60pt;
+      border: 2px solid blue;
+      border-radius: 5px;
+    }
+    .outer {
+      border: 2px solid black;
+      padding: 2px;
+      border-collapse: separate;
+      border-spacing: 1px;
+    }
+    .inner {
+      border: 1px solid black;
+      padding: 1px;
+      border-collapse: separate;
+      border-spacing: 1px;
+    }
+    td, th {
+      padding: 3px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }

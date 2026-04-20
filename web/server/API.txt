@@ -1,0 +1,33 @@
+browser:
+ MPA:
+  /kanji --> list of all kanji
+  /kanji/N --> 1 kanji with number N
+
+  ?sort=number|kanji|radical_no
+  &order=ASC|DESC
+  &page=1...
+  &find=number|kanji|radical_no|on|kun|translation|tags|strokes
+
+ SPA:
+  /spa
+
+API:
+ endpoints:
+  /api/v1/list
+  /api/v1/filter
+  /api/v1/one
+
+ list:
+  ?sort=number|kanji|radical_no
+  &order=ASC|DESC
+ filter:
+  ?radical_no=1..214
+  ?number=1...450
+  ?book=I..V
+  ?on=ア...
+  ?kun=あ...
+  ?translation=/образец/
+  ?tags=/pattern/
+
+ one:
+  ?number=1...

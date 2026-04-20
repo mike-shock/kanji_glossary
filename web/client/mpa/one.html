@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <title>Kanji List: MPA/{{.Ji}}</title>
+  <link rel="stylesheet" type="text/css" href="/static/one.css">
+</head>
+<body>
+  <h1><a href="/kanji">Kanji List</a></h1>
+  <hr />
+  <table class="outer">
+    <tr><td><span>{{.Number}}</span></td><td>号 No</td></tr>
+    <tr>
+      <td><span class="kanji">{{.Ji}}</span></td>
+      <td>
+        <table class="inner">
+          <tr><td>音 On</td></td><td><span>{{.On}}</span></td></tr>
+          <tr><td>訓 Kun</td><td><span>{{.Kun}}</span></td></tr>
+          <tr><td>訳 Translation</td><td><span>{{.Translation}}</span></td></tr>
+          <tr><td>例 Examples</td><td><span>{{.Samples}}</span></td></tr>
+          <tr><td>部 Tags</td><td><span>{{.Tags}}</span></td></tr>
+          <tr><td>冊 Book</td><td><span>{{.Book}}</span></tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td><span>{{.RadicalNo}}</span></td>
+      <td><span>意符 Radical No</span></td>
+    </tr>
+    <tr>
+      <td><span>{{.Strokes}}</span></td>
+      <td><span>字画 Strokes</span></td>
+    </tr>
+  </table>
+  <hr />
+  <button id="back" onclick="history.back();"><span style="font-size:x-large">←</span></button>
+  </body>
+</html>

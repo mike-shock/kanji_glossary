@@ -1,0 +1,3 @@
+web clients:
++ MPA = multi-page app
++ SPA = single-page app

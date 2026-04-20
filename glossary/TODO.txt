@@ -1,0 +1,9 @@
+data:
++ load data from CSV file;
++ load data from XML file;
++ input all the kanji: from XML;
++ add book numbers to all the kanji;
++ add samples to each kanji from in list;
+~ add tags to each kanji from in list;
+- add the samples from my paper books;
+- transfer the data to SQLite database;

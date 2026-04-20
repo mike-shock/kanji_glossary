@@ -1,0 +1,77 @@
+=== RUN   TestNewGlossary
+--- PASS: TestNewGlossary (0.01s)
+=== RUN   TestGlossaryInfo
+Records: 451
+First: 	
+	 Kanji: 今
+	 RadicalNo: 9, Strokes: 4, Extra strokes: 2
+	 On: kon コン, kin キン
+	 Kun: ima いま, imani いまに
+	 Number: 1, Book: I
+	 Samples: 今日は=こんにちは~добрый день; 今月=こんげつ~текущий месяц; 今夕=こんせき/ こんゆう~сегодня вечером; 今は=いまは~сейчас
+	
+Last: 	
+	 Kanji: 曜
+	 RadicalNo: 72, Strokes: 18, Extra strokes: 14
+	 On: yo: ヨウ
+	 Kun: yo: よう
+	 Number: 450, Book: V
+	 Samples: 曜日=ようび~день недели; 日曜(日)=にちよう(び)~воскресенье; 七曜=しちよう~7 светил / 7 дней недели; 黒曜石=こくようせき~обсидиан
+	
+Records: 451
+First: 	
+	 Kanji: 今
+	 RadicalNo: 9, Strokes: 4, Extra strokes: 2
+	 On: kon コン, kin キン
+	 Kun: ima いま, imani いまに
+	 Number: 1, Book: I
+	 Samples: 今日は=こんにちは~добрый день; 今月=こんげつ~текущий месяц; 今夕=こんせき/ こんゆう~сегодня вечером; 今は=いまは~сейчас
+	
+Last: 	
+	 Kanji: 曜
+	 RadicalNo: 72, Strokes: 18, Extra strokes: 14
+	 On: yo: ヨウ
+	 Kun: yo: よう
+	 Number: 450, Book: V
+	 Samples: 曜日=ようび~день недели; 日曜(日)=にちよう(び)~воскресенье; 七曜=しちよう~7 светил / 7 дней недели; 黒曜石=こくようせき~обсидиан
+	
+--- PASS: TestGlossaryInfo (0.01s)
+=== RUN   TestLoadGlossaryFromFile
+--- PASS: TestLoadGlossaryFromFile (0.02s)
+=== RUN   TestGlossaryLength
+--- PASS: TestGlossaryLength (0.01s)
+=== RUN   TestKanjiAsJSON
+--- PASS: TestKanjiAsJSON (0.01s)
+=== RUN   TestListAsJSON
+--- PASS: TestListAsJSON (0.01s)
+=== RUN   TestFindByJi
+--- PASS: TestFindByJi (0.01s)
+=== RUN   TestFindByNumber
+--- PASS: TestFindByNumber (0.01s)
+=== RUN   TestFindByRadical
+--- PASS: TestFindByRadical (0.01s)
+=== RUN   TestKanjiFromJSON
+--- PASS: TestKanjiFromJSON (0.00s)
+=== RUN   TestListFromJSON
+--- PASS: TestListFromJSON (0.00s)
+=== RUN   TestKanjiCorrectness
+--- PASS: TestKanjiCorrectness (0.01s)
+=== RUN   TestOne
+--- PASS: TestOne (0.01s)
+=== RUN   TestGlossarySort
+--- PASS: TestGlossarySort (0.01s)
+=== RUN   TestGlossarySelect
+--- PASS: TestGlossarySelect (0.01s)
+=== RUN   TestGlossaryPage
+--- PASS: TestGlossaryPage (0.01s)
+=== RUN   TestPageByKanjiNumber
+--- PASS: TestPageByKanjiNumber (0.01s)
+=== RUN   TestSplitSell
+--- PASS: TestSplitSell (0.00s)
+=== RUN   TestConvert2CSV
+Successfully converted XML to CSV
+--- PASS: TestConvert2CSV (0.01s)
+=== RUN   TestLoadGlossaryFromXML
+--- PASS: TestLoadGlossaryFromXML (0.01s)
+PASS
+ok  	kanji-list/glossary	0.231s

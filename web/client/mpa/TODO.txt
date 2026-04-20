@@ -1,0 +1,12 @@
+MPA = multi-page app web client:
+ structre:
+ + place JS in a separate file in /ststic/
+
+ features:
+ + ascending and descending sorting in the list
+ + search in web client
+ + page navigation (first, previous, next, last)
+ + hiding navigation on find results page
+ + JavaScript utilities in the external included /static/utility.js
+ + current page number on the navigation bar
+

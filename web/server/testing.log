@@ -1,0 +1,24 @@
+server is running with PID=324475.
+=== RUN   TestHTTPGetList
+--- PASS: TestHTTPGetList (0.00s)
+=== RUN   TestHTTPGetPage
+--- PASS: TestHTTPGetPage (0.00s)
+=== RUN   TestHTTPGetOne
+--- PASS: TestHTTPGetOne (0.00s)
+=== RUN   TestHTTPPost
+--- PASS: TestHTTPPost (0.00s)
+=== RUN   TestAPIlist
+    http_test.go:139: Length: 4 != 0 Request: API filter?tags=?
+    http_test.go:139: Length: 0 != 20 Request: API filter?page_of=42
+--- FAIL: TestAPIlist (0.03s)
+=== RUN   TestAPIone
+--- PASS: TestAPIone (0.00s)
+=== RUN   TestOneAPI
+--- PASS: TestOneAPI (0.01s)
+=== RUN   TestListAPI
+--- PASS: TestListAPI (0.01s)
+=== RUN   TestFilterAPI
+--- PASS: TestFilterAPI (0.01s)
+FAIL
+FAIL	kanji-list/web/server	0.073s
+FAIL

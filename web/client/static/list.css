@@ -1,0 +1,38 @@
+    body {
+      font-family: sans-serif;
+    }
+    .big { font-size: large; }
+    .bold { font-weight: bold; }
+    tbody tr:nth-child(even) td {
+      background-color: #f2f2f2; /* A light gray background */
+    }
+    tbody tr:nth-child(odd) td {
+      background-color: #ffffff; /* White background */
+    }
+    tbody tr:hover td {
+      background-color: #ddd; /* Darker gray on hover */
+    }
+
+
+    .kanji {
+      font-size: 60pt;
+      border: 2px solid blue;
+      border-radius: 5px;
+    }
+    .outer {
+      border: 2px solid black;
+      padding: 2px;
+      border-collapse: separate;
+      border-spacing: 1px;
+    }
+    .inner {
+      border: 1px solid black;
+      padding: 1px;
+      border-collapse: separate;
+      border-spacing: 1px;
+    }
+    td, th {
+      padding: 3px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }

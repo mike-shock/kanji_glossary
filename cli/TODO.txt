@@ -1,0 +1,8 @@
+CLI client for glossary:
+ features:
+ - sort
+ - list by pages
+ - filter
+ - show list by pages
+ - navigate in list: first, last, previous, next page
+ - show one

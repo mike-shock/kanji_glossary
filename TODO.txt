@@ -1,0 +1,39 @@
+kanji-list project:
+ packages:
+ + glossary ~ storage for hieroglyphs
+ + web/server ~ backend for MPA & SPA
+ + web/client/mpa ~ templates for web-client
+ + web/client/spa ~ frontend: Go --> WASM + JS
+ - gui/client ~ web client app
+ - gui/standalone ~ monolith GUI app:
+   - Linux
+   - Windows
+   - Android
+ - database ~ SQLite DB for storing data
+
+ data:
+  initial file:
+  + XML <-- ODT
+  book numbers:
+   I: 001..095 = 95
+   II: 096..190 = 95
+   III: 191..305 = 114
+   IV: 306..422 = 117
+   V: 423..450 = 28
+  formatting:
+  + blanks after ; and , for readability in on, kun, translation fields
+  + tags @ each record
+  category:
+  + action, culture, economy, fauna, flora, human, language, measure, nature, notion, quality, season, space, time, ...
+
+ features:
+ ? POST, PUT request handling @ web server
+ + making CSV file from XML
+ - making XML file from CSV?
+ - making CSV and XML files from SQLite DB?
+ ? radicals list
+ - CRUD in DB: adding and updating kanji?
+
+ testing:
+ + standard Go testing;
+ + testing of web requests by Frisby;

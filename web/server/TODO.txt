@@ -1,0 +1,6 @@
+web-server:
+ features:
+ + managing page links: see API.txt
+ + managing api links: see API.txt
+ + managing static links: external CSS and JS files in /static/ subdirectory
+
